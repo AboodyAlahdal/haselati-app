@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Wallet body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,38 C31,34.69 33.69,32 37,32 L71,32 C74.31,32 77,34.69 77,38 L77,46 L63,46 C59.69,46 57,48.69 57,52 C57,55.31 59.69,58 63,58 L77,58 L77,68 C77,71.31 74.31,74 71,74 L37,74 C33.69,74 31,71.31 31,68 Z" />
+    <!-- Clasp pill -->
+    <path
+        android:fillColor="#E3FCEF"
+        android:pathData="M62,48 L79,48 C80.66,48 82,49.34 82,51 L82,53 C82,54.66 80.66,56 79,56 L62,56 C59.79,56 58,54.21 58,52 C58,49.79 59.79,48 62,48 Z" />
+    <!-- Clasp dot -->
+    <path
+        android:fillColor="#0E8A5F"
+        android:pathData="M64,52 m-2.6,0 a2.6,2.6 0 1,1 5.2,0 a2.6,2.6 0 1,1 -5.2,0" />
+    <!-- Upward trend line inside wallet -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#0E8A5F"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M38,61 L44,54 L49,58 L56,47" />
+    <!-- Trend arrow head -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#0E8A5F"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M50.5,47 L56,47 L56,52.5" />
+    <!-- Subtle top card lip -->
+    <path
+        android:fillColor="#B8F0D6"
+        android:pathData="M37,26 L63,26 C65.21,26 67,27.79 67,30 L33,30 C33,27.79 34.79,26 37,26 Z" />
+</vector>
